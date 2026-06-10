@@ -1,0 +1,73 @@
+{
+  "kind": "collectionType",
+  "collectionName": "configuracion_sitios",
+  "info": {
+    "singularName": "configuracion-sitio",
+    "pluralName": "configuracion-sitios",
+    "displayName": "ConfiguracionSitio"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombreEmpresa": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "text"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "repositorioUrl": {
+      "type": "string"
+    },
+    "linkedinSebastian": {
+      "type": "string"
+    },
+    "linkedinMateo": {
+      "type": "string"
+    },
+    "githubIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "linkedinIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "telefonoIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "activo": {
+      "type": "boolean"
+    }
+  }
+}
